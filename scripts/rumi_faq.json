@@ -14,8 +14,8 @@
         "a quien ayudan",
         "ama uprm"
       ],
-      "en": "**AMA UPRM** is the student chapter of the American Marketing Association at UPR Mayagüez, founded in 2018 and a **Top 20** collegiate chapter worldwide. It helps:\n• **Students of any major** — real client projects (ELEVATE), mentorship, workshops, competitions and ICC.\n• **Puerto Rico businesses and nonprofits** — free or low-cost consulting through ELEVATE.\n• **Companies** — direct access to 93+ future marketers through sponsorships.",
-      "es": "**AMA UPRM** es el capítulo estudiantil de la American Marketing Association en el RUM, fundado en 2018 y **Top 20** mundial entre capítulos universitarios. Ayuda a:\n• **Estudiantes de cualquier concentración** — proyectos con clientes reales (ELEVATE), mentoría, talleres, competencias e ICC.\n• **Negocios y organizaciones de Puerto Rico** — consultoría gratis o a bajo costo con ELEVATE.\n• **Empresas** — acceso directo a más de 93 futuros mercadólogos mediante auspicios.",
+      "en": "**AMA UPRM** is the student chapter of the American Marketing Association at UPR Mayagüez, founded in 2018 and a **Top 20** collegiate chapter worldwide. It helps:\n• **Students of any major** — real client projects (ELEVATE), mentorship, workshops, competitions and ICC.\n• **Puerto Rico businesses and nonprofits** — free or low-cost consulting through ELEVATE.\n• **Companies** — direct access to 95+ future marketers through sponsorships.",
+      "es": "**AMA UPRM** es el capítulo estudiantil de la American Marketing Association en el RUM, fundado en 2018 y **Top 20** mundial entre capítulos universitarios. Ayuda a:\n• **Estudiantes de cualquier concentración** — proyectos con clientes reales (ELEVATE), mentoría, talleres, competencias e ICC.\n• **Negocios y organizaciones de Puerto Rico** — consultoría gratis o a bajo costo con ELEVATE.\n• **Empresas** — acceso directo a más de 95 futuros mercadólogos mediante auspicios.",
       "actions": [
         "join",
         "elevate"
@@ -605,7 +605,9 @@
         "que ha hecho elevate",
         "what has elevate done",
         "trabajos de elevate",
-        "elevate work"
+        "elevate work",
+        "clientes de elevate",
+        "elevate clients"
       ],
       "en": "ELEVATE has worked with two real clients: the **UPRM Teacher Preparation Program** ([see the case](case-ppm.html)) and **Caribbean Cancer Care Services**, including the «Atrévete a Contestar» activation at the 5K/10K Fuerza y Esperanza ([see the case](case-cancer-relief.html)).",
       "es": "ELEVATE ha trabajado con dos clientes reales: el **Programa de Preparación de Maestros del RUM** ([ver el caso](case-ppm.html)) y **Caribbean Cancer Care Services**, incluida la activación «Atrévete a Contestar» en el 5K/10K Fuerza y Esperanza ([ver el caso](case-cancer-relief.html)).",
@@ -642,6 +644,153 @@
       ],
       "en": "I answer from **this site's information**, the chapter's 2026–27 Chapter Plan and a curated FAQ written by members. For open questions I use **free AI models** in order — Groq, then Cloudflare Workers AI, then OVHcloud — and if they're busy I answer from my own knowledge base. **Emails and phone numbers are masked** before your question reaches any AI model, so please don't share sensitive details. I can make mistakes. More on [Meet RUMi](ai.html).",
       "es": "Contesto con **la información de este sitio**, el Chapter Plan 2026–27 del capítulo y un FAQ escrito por miembros. Para preguntas abiertas uso **modelos de IA gratuitos** en orden — Groq, luego Cloudflare Workers AI y luego OVHcloud — y si están ocupados contesto con mi propia base de conocimiento. **Los correos y teléfonos se ocultan** antes de que tu pregunta llegue a un modelo de IA, así que no compartas datos sensibles. Puedo equivocarme. Más en [Conoce a RUMi](ai.html)."
+    },
+    {
+      "id": "awards",
+      "keywords": [
+        "premios",
+        "premio",
+        "awards",
+        "award",
+        "reconocimientos",
+        "recognition",
+        "logros",
+        "logro",
+        "achievements",
+        "achieve",
+        "achieved",
+        "que han ganado",
+        "what have you won",
+        "regionals",
+        "regionales",
+        "perfect pitch",
+        "design lab",
+        "galadem"
+      ],
+      "en": "Our recognition so far:\n• **Regionals 2026:** **1st place in Perfect Pitch** and **3rd place in Design Lab**.\n• **Among AMA’s top collegiate chapters six consecutive years** (since 2021) and **Top 20 worldwide**.\n• **Social Impact Award** at the first GALADEM gala (2025–26) for our service to Puerto Rico.\nAll of them are on the About page under Awards, and each year’s results are in our annual reports.",
+      "es": "Nuestros reconocimientos:\n• **Regionals 2026:** **1er lugar en Perfect Pitch** y **3er lugar en Design Lab**.\n• **Entre los top chapters colegiales de AMA seis años consecutivos** (desde 2021) y **Top 20 mundial**.\n• **Social Impact Award** en la primera gala GALADEM (2025–26) por nuestro servicio a Puerto Rico.\nEstán en la página Nosotros, en Premios, y los resultados de cada año están en nuestros reportes anuales.",
+      "actions": [
+        "join"
+      ]
+    },
+    {
+      "id": "rsvp",
+      "keywords": [
+        "confirmar asistencia",
+        "confirmo asistencia",
+        "confirmo mi asistencia",
+        "rsvp",
+        "registrarme a un evento",
+        "registrarme en un evento",
+        "inscribirme a un evento",
+        "como me registro",
+        "how do i register",
+        "register for an event",
+        "sign up for an event",
+        "reservar espacio",
+        "apuntarme"
+      ],
+      "en": "On the **events page**, upcoming events have an **RSVP** button: tap it, enter your **name and email** and press **Confirm** — that’s it, you’re on the list. Sales, raffles and fundraisers don’t need an RSVP; just use **Add to calendar**. An RSVP is a registration, so please come if you can or let us know at ama@uprm.edu.",
+      "es": "En la **página de eventos**, los próximos eventos tienen un botón **Confirmar asistencia**: tócalo, escribe tu **nombre y correo** y presiona **Confirmar** — listo, estás en la lista. Las ventas, rifas y recaudaciones no necesitan confirmación; usa **Agregar al calendario**. Confirmar es un registro, así que ven si puedes o avísanos a ama@uprm.edu.",
+      "actions": [
+        "events"
+      ]
+    },
+    {
+      "id": "membership_contact",
+      "keywords": [
+        "contact about membership",
+        "contacto de membresia",
+        "dudas de membresia",
+        "preguntas de membresia",
+        "membership questions",
+        "who handles membership",
+        "quien lleva membresia",
+        "encargada de membresia",
+        "encargado de membresia",
+        "vp de membresia",
+        "vp of membership",
+        "contact for membership",
+        "contactar sobre membresia",
+        "escribir sobre membresia"
+      ],
+      "en": "For membership questions, write to **María F. Rivera, VP of Membership**, at [maria.rivera204@upr.edu](mailto:maria.rivera204@upr.edu). For anything else, the chapter inbox is [ama@uprm.edu](mailto:ama@uprm.edu).",
+      "es": "Para dudas de membresía, escríbele a **María F. Rivera, VP de Membresía**, a [maria.rivera204@upr.edu](mailto:maria.rivera204@upr.edu). Para todo lo demás, el correo del capítulo es [ama@uprm.edu](mailto:ama@uprm.edu).",
+      "actions": [
+        "join",
+        "faq"
+      ]
+    },
+    {
+      "id": "elevate_results",
+      "keywords": [
+        "results for your clients",
+        "resultados para sus clientes",
+        "resultados de elevate",
+        "elevate results",
+        "what results",
+        "que resultados",
+        "que lograron",
+        "what did elevate deliver",
+        "entregables",
+        "deliverables",
+        "que entregaron"
+      ],
+      "en": "Each ELEVATE project ends with concrete deliverables:\n• **UPRM Teacher Preparation Program** — market research, competitor analysis, a website audit, a proposed information architecture and UX/UI mockups for a website redesign ([see the case](case-ppm.html)).\n• **Caribbean Cancer Care Services** — the «Atrévete a Contestar» campaign concept, an engagement plan, the on-site activation at the 5K/10K Fuerza y Esperanza, recorded interviews and two videos ([see the case](case-cancer-relief.html)).",
+      "es": "Cada proyecto de ELEVATE termina con entregables concretos:\n• **Programa de Preparación de Maestros del RUM** — investigación de mercado, análisis de competidores, auditoría del sitio web, propuesta de arquitectura de información y diseños UX/UI para rediseñar su web ([ver el caso](case-ppm.html)).\n• **Caribbean Cancer Care Services** — el concepto de campaña «Atrévete a Contestar», un plan de interacción, la activación en el 5K/10K Fuerza y Esperanza, entrevistas grabadas y dos videos ([ver el caso](case-cancer-relief.html)).",
+      "actions": [
+        "elevate",
+        "hire"
+      ]
+    },
+    {
+      "id": "sponsor_premier",
+      "keywords": [
+        "nivel mas alto",
+        "highest level",
+        "top level",
+        "premier partner",
+        "premier",
+        "nivel premier",
+        "mas caro",
+        "biggest package",
+        "paquete mas grande",
+        "que incluye cada nivel",
+        "what does each level include"
+      ],
+      "en": "The highest level is **Premier Partner ($5,000)**. It includes everything in AMPLIFY Partner (recognition, a dedicated promo reel, featured content, internship and job promotion, Annual Report recognition), plus: a **sponsored professional experience** (career talk, workshop, panel, info session or conference), the **AMPLIFY Corporate Challenge** with a real business challenge for students, an **opt-in résumé portfolio** and a **Partnership Impact Report**.",
+      "es": "El nivel más alto es **Premier Partner ($5,000)**. Incluye todo lo de AMPLIFY Partner (reconocimiento, un reel promocional dedicado, contenido destacado, difusión de internados y empleos, reconocimiento en el Reporte Anual), y además: una **experiencia profesional auspiciada** (charla, taller, panel, sesión informativa o conferencia), el **AMPLIFY Corporate Challenge** con un reto real para los estudiantes, un **portafolio de resumés** de quienes acepten compartirlo y un **Partnership Impact Report**.",
+      "actions": [
+        "sponsor",
+        "sponsors"
+      ]
+    },
+    {
+      "id": "recent_activity",
+      "keywords": [
+        "que hicieron",
+        "what did you do",
+        "ultimamente",
+        "lately",
+        "recently",
+        "recientemente",
+        "este semestre",
+        "this semester",
+        "que han hecho",
+        "what have you done",
+        "actividades recientes",
+        "recent activities",
+        "en diciembre",
+        "in december",
+        "en noviembre",
+        "in november"
+      ],
+      "en": "Some highlights from this fall: **AMA Marketing Week** (Oct 19–23), the **5K Fuerza y Esperanza** activation with Caribbean Cancer Care Services, the **Think AI, Think Marketing** talk with Luis González (Nov 12), a visit to the **Casa Linda** nursing home, car-wash fundraisers for ICC and, at **Regionals 2026**, **1st place in Perfect Pitch** and **3rd in Design Lab**. Past events and recaps are on the events page and the blog.",
+      "es": "Algunos momentos de este semestre: **AMA Marketing Week** (19–23 oct), la activación en el **5K Fuerza y Esperanza** con Caribbean Cancer Care Services, la charla **Think AI, Think Marketing** con Luis González (12 nov), una visita al hogar **Casa Linda**, car wash para recaudar fondos para ICC y, en **Regionals 2026**, **1er lugar en Perfect Pitch** y **3ro en Design Lab**. Los eventos pasados y los recaps están en la página de eventos y en el blog.",
+      "actions": [
+        "events",
+        "instagram"
+      ]
     }
   ]
 }

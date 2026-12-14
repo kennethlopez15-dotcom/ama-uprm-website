@@ -670,7 +670,7 @@
     // when everything after the colon is action keys, so a sentence ending in "action: sign up" survives.
     var m = text.match(/\n?[ \t]*[*_]*[ \t]*(?:ACTIONS?|ACCIONES|ACCI[OÓ]N(?:ES)?)[ \t]*[*_]*[ \t]*:[ \t]*[*_]*([^\n]*)\s*$/i);
     var keys = m ? m[1].replace(/[*_`.]/g, '').split(/[,\s]+/).map(function (a) { return a.trim().toLowerCase(); }).filter(Boolean) : [];
-    if (m && keys.length && keys.every(function (k) { return AI_ACTIONS.indexOf(k) !== -1; })) { actions = keys.filter(function (a) { return A[a]; }).slice(0, 2); text = text.slice(0, m.index).trim(); }
+    if (m && keys.every(function (k) { return AI_ACTIONS.indexOf(k) !== -1; })) { actions = keys.filter(function (a) { return A[a]; }).slice(0, 2); text = text.slice(0, m.index).trim(); }
     text = text.replace(/\s*\(?`([a-z_]+)`\)?/g, function (m, k) { return AI_ACTIONS.indexOf(k) !== -1 ? '' : m; });
     if (/\[?UNANSWERED\]?/.test(text)) { unanswered = true; text = text.replace(/\[?UNANSWERED\]?/g, '').trim(); }
     text = unmaskLabels(text);
