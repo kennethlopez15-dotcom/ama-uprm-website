@@ -236,6 +236,8 @@
     // "Who is the fundraising coordinator?" asks for a person, not the topic.
     if (/ (quien|quienes|who) /.test(q) && boardMatch(text).length) return 'board';
     if (best === 'faq:eboard' && / (quien|quienes|who|miembros|members|integrantes|lista|list) /.test(q)) return 'board';
+    // "Which sponsor package lets us run a workshop?" is about sponsoring, not the events list (2026-12-14).
+    if (best && best.indexOf('sponsor') === -1 && ['donate', 'icc'].indexOf(best) === -1 && / (sponsor\w*|auspici\w*|patrocin\w*) /.test(q) && (kb && (kb.faq || []).some(function (f) { return f.id === 'sponsor_benefits'; }))) return 'faq:sponsor_benefits';
     // "What is ELEVATE and how much does it cost?" is about ELEVATE, not membership dues.
     if (best === 'dues') {
       if (topic('elevate') || topic('elevate_client')) return (kb && (kb.faq || []).some(function (f) { return f.id === 'elevate_cost'; })) ? 'faq:elevate_cost' : 'elevate';
