@@ -100,7 +100,16 @@
         " national",
         "national ama membership",
         "ama membership",
-        "membresia de ama"
+        "membresia de ama",
+        "pay ama national",
+        "pay national",
+        "national dues",
+        "separately",
+        "pagar ama nacional",
+        "pagar aparte",
+        "cuota nacional",
+        "aparte a ama",
+        "pay ama separately"
       ],
       "en": "Beyond the chapter, AMA's national membership gives access to AMA's training and resources, discounts on conferences and on the **Professional Certified Marketer (PCM)** credential, and the right to compete in AMA's collegiate competitions (only active national members can compete). Ask Membership how national dues work this semester: [maria.rivera204@upr.edu](mailto:maria.rivera204@upr.edu).",
       "es": "Además del capítulo, la membresía nacional de AMA da acceso a adiestramientos y recursos de AMA, descuentos en conferencias y en la credencial **Professional Certified Marketer (PCM)**, y el derecho a competir en las competencias universitarias de AMA (solo pueden competir miembros nacionales activos). Pregunta a Membresía cómo funciona la cuota nacional este semestre: [maria.rivera204@upr.edu](mailto:maria.rivera204@upr.edu).",
@@ -804,6 +813,59 @@
       "actions": [
         "events",
         "instagram"
+      ]
+    },
+    {
+      "id": "off_topic_tasks",
+      "keywords": [
+        "essay",
+        "ensayo",
+        "homework",
+        "tarea",
+        "assignment",
+        "asignacion",
+        "write me",
+        "escribeme un",
+        "hazme un",
+        "hazme la",
+        "poem",
+        "poema",
+        "resuelve",
+        "solve this",
+        "translate this",
+        "traduce esto"
+      ],
+      "en": "I can’t write essays or do assignments — I’m here for **AMA UPRM**. I can tell you about joining, events, ELEVATE or sponsoring, and my free marketing tools can **review your Instagram or LinkedIn bio**, suggest **names and slogans**, build a **color palette** or **audit a website**.",
+      "es": "No puedo escribir ensayos ni hacer asignaciones — estoy aquí para **AMA UPRM**. Te puedo contar cómo unirte, de eventos, ELEVATE o auspicios, y mis herramientas gratis de mercadeo pueden **revisar tu bio de Instagram o LinkedIn**, sugerir **nombres y eslóganes**, crear una **paleta de colores** o **auditar una página web**.",
+      "actions": [
+        "join",
+        "events"
+      ]
+    },
+    {
+      "id": "big_little",
+      "keywords": [
+        "big & little",
+        "big and little",
+        "big little",
+        "big y little",
+        "mi big",
+        "my big",
+        "un big",
+        "a big",
+        "como me asignan",
+        "how do i get a big",
+        "how are bigs assigned",
+        "emparejan",
+        "matching",
+        "mentoria",
+        "mentorship"
+      ],
+      "en": "**BIG & Little** is our mentorship program, curated by the **Membership team**: an experienced member (BIG) is paired with a newer member (little) who wants guidance, support or a familiar face at every event. **How you get one:** join the chapter — matching happens **at the start of each semester** — and then enjoy the **monthly BIG & Little socials**.",
+      "es": "**BIG & Little** es nuestro programa de mentoría, a cargo del **equipo de Membresía**: un miembro con experiencia (BIG) se empareja con uno más nuevo (little) que quiere guía, apoyo o una cara conocida en cada evento. **Cómo te asignan uno:** únete al capítulo — los emparejamientos se hacen **al inicio de cada semestre** — y disfruta las **actividades mensuales de BIG & Little**.",
+      "actions": [
+        "join",
+        "programs"
       ]
     }
   ]
